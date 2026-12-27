@@ -43,7 +43,7 @@ dialog{color:#f5f5f5}#adm{width:420px;padding:18px;border:1px solid #444}#adm in
 <dialog id="d"><img id="big" alt="Arte ampliada"><form method="dialog"><button class="btn">Fechar</button></form></dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
-let S=[["Arte individual","Uma arte personalizada com a sua identidade.",15.5],["Parceria de 30 dias","Criação de conteúdo e divulgação por um mês.",25],["DVD","Seus registros reunidos em vídeo.",45],["Melhores momentos","Edição com os lances da sua trajetória.",25]],c=[0,0,0,0];let C=[],A=null,T=0,off=0,cupom="",db=null,up=null,ready=false;
+let S=[["Arte individual","Uma arte personalizada com a sua identidade.",15.5],["Parceria de 30 dias","Criação de conteúdo e divulgação por um mês.",25],["DVD","Seus registros reunidos em vídeo.",45],["Melhores momentos","Edição com os lances da sua trajetória.",25]],c=[0,0,0,0];let C=[{c:"DVPROMO",v:5,t:"r"}],A=null,T=0,off=0,cupom="",db=null,up=null,ready=false;
 const $=i=>document.getElementById(i),R=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const E=s=>String(s).replace(/[&<>"']/g,x=>"&#"+x.charCodeAt(0)+";");
 function list(){$("list").innerHTML=S.map((s,i)=>`<div class="row"><div><h3>${E(s[0])}</h3><p style="margin:0">${E(s[1])}</p></div><b>${R(s[2])}</b><button class="btn" data-i="${i}" data-d="1" aria-label="Adicionar ${E(s[0])}">+</button></div>`).join("")}
